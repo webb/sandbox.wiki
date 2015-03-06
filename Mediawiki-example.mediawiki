@@ -1,0 +1,5 @@
+Here's an example
+
+[[https://github.com/webb/sandbox/wiki/assets/NIEMarchitecture.png]]
+
+OK
